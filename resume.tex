@@ -18,6 +18,7 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{needspace}
 \ifdefined\pdfgentounicode
 \input{glyphtounicode}
 \fi
@@ -100,7 +101,9 @@
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{
+    \begin{itemize}[leftmargin=0.15in, itemsep=1pt, topsep=2pt]
+}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 %-------------------------------------------
@@ -199,6 +202,7 @@
         \resumeItem{Maintain queriability and ontology of the wiki's content for organized, accessible documentation.}
       \resumeItemListEnd
 
+  \Needspace{18\baselineskip}
     \resumeSubheading
       {Event Logistics Associate}{Sept 2025 -- Nov 2025}
       {Tathva}{}
@@ -258,7 +262,6 @@
     {\textbf{GeneScope} $|$ \emph{AI, FastAPI, React, Mathematical Risk Scoring}}{2026}
     \resumeItemListStart
     \resumeItem{Developed web-based genetic risk assessment platform predicting 10 inherited diseases via weighted clinical scoring.}
-    \vspace{-12pt}
     \resumeItem{Designed transparent risk model combining Family (40\%), Lifestyle (35\%), and Lab Values (25\%) with Class I--IV stratification.}
     \resumeItem{Built personalized prevention engine generating screening plans, urgency levels, and consultation guidance.}
     \resumeItem{Implemented full-stack architecture (FastAPI backend + React/Vite frontend) with explainable outputs and rule auditability.}
@@ -268,18 +271,18 @@
     \resumeProjectHeading
     {\textbf{Grid-X - Distributed Compute Mesh} $|$ \emph{FastAPI, WebSockets, Docker, TypeScript SDK}}{2026}
     \resumeItemListStart
-    \resumeItem{Designed coordinator-worker distributed architecture for isolated Python job execution across LAN nodes.}
+    \resumeItem{Designed a coordinator-worker distributed execution system enabling isolated Python workloads across LAN-connected machines using FastAPI, WebSockets and Docker.}
     \resumeItem{Built FastAPI scheduler with HTTP + WebSocket endpoints for real-time job streaming and worker state tracking.}
-    \vspace{-12pt}
     \resumeItem{Implemented Docker-backed worker agents with resource monitoring and task lifecycle management.}
     \resumeItem{Developed modular TypeScript SDK for job submission, worker registration, and credit-based execution logic.}
     \resumeItemListEnd
 
     \resumeProjectHeading
-    {\textbf{Image Metadata Cleaner}}{2026}
+    {\textbf{Image Metadata Cleaner} $|$ \emph{JavaScript, HTML, CSS}}{2026}
     \resumeItemListStart
-    \resumeItem{Built a fully local utility for removing metadata from image files while keeping files on the user's device.}
-    \resumeItem{Implemented batch processing and support for PNG, JPG, HEIC, and WebP image formats.}
+    \resumeItem{Developed a browser-based image sanitization tool that removes embedded metadata to help protect user privacy without uploading files to external servers.}
+    \resumeItem{Implemented image format detection and validation for JPEG, PNG, WebP, and GIF, with support for batch image processing.}
+    \resumeItem{Built an interactive interface for uploading, previewing, and managing images, with metadata inspection to identify removed information.}
     \resumeItemListEnd
 
 
